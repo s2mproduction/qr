@@ -1,0 +1,9 @@
+# Robots.txt untuk QR Generator Pro
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://s2m.web.id/sitemap.xml
+
+# Disallow sensitive files
+Disallow: /.htaccess
